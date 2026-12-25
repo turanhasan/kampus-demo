@@ -1,0 +1,46 @@
+import{n as e}from"./_yap-Dr95157s.js";var t=[e({id:`kart-fonk-merdiven`,title:`Merdiven çık`,unit:`k-fonk`,grades:[3,4],outcome:`Fonksiyonla bir basamağı bir kez tanımlar ve tekrar tekrar çağırır.`,minutes:10,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 4 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:6,start:{x:0,y:5,dir:`D`},goal:{x:3,y:2},walls:[],gems:[{x:1,y:4},{x:2,y:3}],maxCards:4,allowed:[`ileri`,`sol`,`sag`,`fonk`],funcMax:4}}),e({id:`kart-fonk-merdiven-in`,title:`Merdiven in`,unit:`k-fonk`,grades:[3,4],outcome:`Tekrar eden adım grubunu fark edip fonksiyona dönüştürür.`,minutes:10,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 4 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:6,start:{x:0,y:0,dir:`D`},goal:{x:3,y:3},walls:[],gems:[{x:1,y:1},{x:2,y:2}],maxCards:4,allowed:[`ileri`,`sag`,`sol`,`fonk`],funcMax:4}}),e({id:`kart-fonk-saga-merdiven`,title:`Sağa merdiven`,unit:`k-fonk`,grades:[3,4],outcome:`Aynı örüntüyü fonksiyonla az kartta ifade eder.`,minutes:10,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 4 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:7,start:{x:0,y:6,dir:`K`},goal:{x:3,y:3},walls:[],gems:[{x:1,y:5},{x:2,y:4}],maxCards:3,allowed:[`ileri`,`sag`,`sol`,`fonk`],funcMax:4}}),e({id:`kart-fonk-sola-merdiven`,title:`Sola merdiven`,unit:`k-fonk`,grades:[3,4],outcome:`Bir örüntünün başladığı ve bittiği noktayı bulup fonksiyona yazar.`,minutes:10,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 4 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:6,start:{x:5,y:5,dir:`B`},goal:{x:2,y:2},walls:[],gems:[{x:4,y:4},{x:3,y:3}],maxCards:4,allowed:[`ileri`,`sag`,`sol`,`fonk`],funcMax:4}}),e({id:`kart-fonk-cit`,title:`Bahçe çiti`,unit:`k-fonk`,grades:[4],outcome:`Beş adımlık bir örüntüyü fonksiyona koyar ve çağırır.`,minutes:10,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 5 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:7,start:{x:0,y:6,dir:`D`},goal:{x:6,y:3},walls:[],gems:[{x:2,y:5},{x:4,y:4}],maxCards:4,allowed:[`ileri`,`sol`,`sag`,`fonk`],funcMax:5}}),e({id:`kart-fonk-asagi-cit`,title:`Aşağı çit`,unit:`k-fonk`,grades:[4],outcome:`Uzun bir örüntüyü fonksiyonla kısaltır.`,minutes:10,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 5 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:7,start:{x:0,y:0,dir:`G`},goal:{x:3,y:6},walls:[],gems:[{x:1,y:2},{x:2,y:4}],maxCards:4,allowed:[`ileri`,`sol`,`sag`,`fonk`],funcMax:5}}),e({id:`kart-fonk-tek-kart`,title:`Tek kartla merdiven`,unit:`k-fonk`,grades:[4],outcome:`Fonksiyon kartını tekrar kartıyla birlikte kullanır.`,minutes:12,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 4 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Tekrar kartı "Fonksiyon" kartını da tekrarlayabilir!
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:6,start:{x:0,y:5,dir:`D`},goal:{x:3,y:2},walls:[],gems:[{x:1,y:4},{x:2,y:3}],maxCards:2,allowed:[`ileri`,`sol`,`sag`,`tekrar3`,`fonk`],funcMax:4}}),e({id:`kart-fonk-uzun-merdiven`,title:`Uzun merdiven`,unit:`k-fonk`,grades:[4],outcome:`Fonksiyon ve döngüyü birleştirerek en kısa programı yazar.`,minutes:12,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 4 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Tekrar kartı "Fonksiyon" kartını da tekrarlayabilir!
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:7,start:{x:0,y:0,dir:`D`},goal:{x:4,y:4},walls:[],gems:[{x:1,y:1},{x:2,y:2},{x:3,y:3}],maxCards:2,allowed:[`ileri`,`sag`,`sol`,`tekrar4`,`fonk`],funcMax:4}}),e({id:`kart-fonk-kare-bahce`,title:`Kare bahçe`,unit:`k-fonk`,grades:[4],outcome:`Fonksiyonun içinde döngü kullanır.`,minutes:12,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 3 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Tekrar kartı "Fonksiyon" kartını da tekrarlayabilir!
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:7,start:{x:1,y:1,dir:`D`},goal:{x:1,y:4},walls:[],gems:[{x:4,y:1},{x:4,y:4}],maxCards:2,allowed:[`ileri`,`sag`,`tekrar3`,`fonk`],funcMax:3}}),e({id:`kart-fonk-kale-duvari`,title:`Kale duvarı`,unit:`k-fonk`,grades:[4],outcome:`İç içe yapı kurar: fonksiyon içinde tekrar, ana programda tekrar.`,minutes:12,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 5 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Tekrar kartı "Fonksiyon" kartını da tekrarlayabilir!
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:8,start:{x:0,y:7,dir:`K`},goal:{x:3,y:1},walls:[],gems:[{x:1,y:5},{x:2,y:3}],maxCards:3,allowed:[`ileri`,`sag`,`sol`,`tekrar2`,`fonk`],funcMax:5}}),e({id:`kart-fonk-basamakli-yol`,title:`Basamaklı yol`,unit:`k-fonk`,grades:[4],outcome:`Fonksiyon gövdesinde döngüyle uzun basamakları kısaltır.`,minutes:12,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 5 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Tekrar kartı "Fonksiyon" kartını da tekrarlayabilir!
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:8,start:{x:0,y:0,dir:`D`},goal:{x:6,y:3},walls:[],gems:[{x:2,y:1},{x:4,y:2}],maxCards:2,allowed:[`ileri`,`sag`,`sol`,`tekrar2`,`tekrar3`,`fonk`],funcMax:5}}),e({id:`kart-fonk-engelli`,title:`Engelli dans`,unit:`k-fonk`,grades:[4],outcome:`Engellerin arasından geçen örüntüyü fonksiyonla tekrarlar.`,minutes:12,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 5 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:7,start:{x:1,y:5,dir:`D`},goal:{x:3,y:1},walls:[{x:2,y:5},{x:3,y:4}],gems:[{x:2,y:3}],maxCards:3,allowed:[`ileri`,`sol`,`sag`,`fonk`],funcMax:5}}),e({id:`kart-fonk-buyuk-merdiven`,title:`Büyük merdiven`,unit:`k-fonk`,grades:[4],outcome:`Fonksiyon, tekrar ve örüntü bilgisini birlikte kullanır.`,minutes:12,summary:`Tekrar eden adımları fonksiyona koy.`,instructions:`Yol aynı adım grubunun tekrarından oluşuyor.
+Önce tekrar eden grubu bul ve fonksiyon şeridine diz (en fazla 5 kart).
+Sonra ana programda "Fonksiyon" kartını kullan.
+Tekrar kartı "Fonksiyon" kartını da tekrarlayabilir!
+Mücevherler her grubun sonunda duruyor.`,hint:`İlk mücevhere kadar robot hangi kartları kullanıyor? Fonksiyon o kartlar olabilir.`,puzzle:{size:8,start:{x:0,y:7,dir:`D`},goal:{x:6,y:4},walls:[],gems:[{x:2,y:6},{x:4,y:5}],maxCards:2,allowed:[`ileri`,`sol`,`sag`,`tekrar2`,`tekrar3`,`fonk`],funcMax:5}})];export{t as TASKS};
